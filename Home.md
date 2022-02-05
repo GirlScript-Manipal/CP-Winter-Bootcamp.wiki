@@ -1,8 +1,8 @@
 Welcome to the CP-Winter-Bootcamp wiki!
 
-1. What is Competitive programming?
+### What is Competitive programming?
 
-> Programming is fun, programming is an exercise for your brain, programming is a mental sport and when this sport is held over the internet involving sport programmer as a contestant then it is called Competitive Programming. 
+Programming is fun, programming is an exercise for your brain, programming is a mental sport and when this sport is held over the internet involving sport programmer as a contestant then it is called Competitive Programming. 
 
 ### How to Approach a Question
 
