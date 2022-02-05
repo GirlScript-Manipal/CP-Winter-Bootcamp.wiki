@@ -25,4 +25,4 @@ Go through the basic syntax of the language you choose. Going in-depth is not ne
 * [Java](https://www.youtube.com/watch?v=eIrMbAQSU34)
 * [Python](https://www.youtube.com/watch?v=rfscVS0vtbw&list=PLWKjhJtqVAbnqBxcdjVGgT3uVR10bzTEB)
 
-Check [this](https://unacademy.com/a/i-p-c-beginner-track) out if you're inclined on participating in ICPC, which is an international-level coding contest.
+Check [this](https://unacademy.com/a/i-p-c-beginner-track) out if you're inclined on participating in [ICPC](https://icpc.global/), which is an international-level coding contest.
